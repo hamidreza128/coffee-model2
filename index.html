@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midnight Lounge | طعم اصیل شب</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: { 900: '#050505', 800: '#0a0a0a', 700: '#121212' },
+                        gold: { 400: '#FBBF24', 500: '#F59E0B', 600: '#D97706' }
+                    },
+                    animation: { 'fade-in-up': 'fadeInUp 0.8s ease-out forwards' },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #000; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-gradient-to-b from-gray-900 via-gray-900 to-black text-gray-300 min-h-screen antialiased selection:bg-gold-500 selection:text-black">
+
+    <header id="navbar" class="fixed top-0 w-full z-50 transition-all duration-500 py-4 px-6 border-b border-transparent">
+        <div class="max-w-3xl mx-auto relative flex justify-center items-center">
+            
+            <a href="https://instagram.com/YOUR_ID" target="_blank" 
+               class="absolute left-0 p-2 text-gold-400 hover:text-white transition-all duration-300 hover:scale-110 active:scale-95"
+               aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+            </a>
+
+            <div class="text-center">
+                <h1 class="text-2xl font-black tracking-widest text-gold-400 uppercase drop-shadow-md">MIDNIGHT</h1>
+                <p class="text-[0.6rem] text-gray-400 tracking-[0.3em] uppercase">LOUNGE TEHRAN</p>
+            </div>
+            
+            <div class="absolute right-0 w-10"></div>
+        </div>
+    </header>
+
+    <section class="relative h-[60vh] w-full overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1920&auto=format&fit=crop" 
+             alt="Midnight Mood" class="absolute inset-0 w-full h-full object-cover opacity-80">
+        <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/60 to-black/30"></div>
+        <div class="absolute bottom-0 w-full p-8 pb-12 flex flex-col items-center justify-end h-full text-center z-10">
+            <h2 class="text-4xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-tr from-gold-400 to-amber-200 drop-shadow-lg mb-2 animate-fade-in-up">طعم اصیل شب</h2>
+            <div class="w-16 h-1 bg-gold-500 rounded-full mb-4"></div>
+            <p class="text-gray-400 font-light text-sm md:text-base max-w-md animate-fade-in-up" style="animation-delay: 0.2s;">تجربه‌ای متفاوت در قلب تهران</p>
+        </div>
+    </section>
+
+    <nav class="sticky top-[70px] z-40 bg-gray-900/80 backdrop-blur-lg border-b border-white/5 shadow-2xl">
+        <div class="max-w-3xl mx-auto">
+            <div class="flex overflow-x-auto no-scrollbar py-4 px-4 gap-6" id="category-list">
+                </div>
+        </div>
+    </nav>
+
+    <main class="max-w-3xl mx-auto px-4 py-8 pb-20 min-h-screen">
+        <div id="menu-list" class="flex flex-col gap-6">
+            </div>
+    </main>
+
+    <footer class="bg-black py-10 text-center border-t border-white/5">
+        <p class="text-gold-400 font-bold text-lg mb-4">MIDNIGHT LOUNGE</p>
+        
+        <a href="https://instagram.com/YOUR_ID" target="_blank" class="inline-flex items-center gap-2 text-gray-400 hover:text-gold-400 transition-colors mb-6 text-sm border border-white/10 px-4 py-2 rounded-full hover:border-gold-400">
+             <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+             دنبال کردن ما در اینستاگرام
+        </a>
+        
+        <p class="text-xs text-gray-700">© 2024 Design by Midnight</p>
+    </footer>
+
+    <script>
+        const categories = [
+            { id: 'main', name: 'شام اصلی' },
+            { id: 'starter', name: 'پیش‌غذا' },
+            { id: 'mocktails', name: 'موکتل‌ها' },
+            { id: 'hotbar', name: 'بار گرم' }
+        ];
+
+        const menuItems = [
+            { id: 1, category: 'main', title: 'استیک ریب‌آی', desc: '۴۰۰ گرم گوشت گوساله گریل شده، سس قارچ ترافل، پوره سیب‌زمینی', price: 950000, img: 'https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=300&q=80' },
+            { id: 2, category: 'main', title: 'لمب چاپس', desc: 'دنده کباب گوسفندی مرینیت شده با رزماری، سس انار', price: 880000, img: 'https://images.unsplash.com/photo-1603073163308-9654c3fb70b5?auto=format&fit=crop&w=300&q=80' },
+            { id: 3, category: 'mocktails', title: 'بلو اسکای', desc: 'سیروپ بلو کاراسائو، آب آناناس، لیمو تازه', price: 140000, img: 'https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=300&q=80' },
+            { id: 4, category: 'mocktails', title: 'سان‌ست لاور', desc: 'آب پرتقال خونی، سیروپ گرنادین، رزماری', price: 135000, img: 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300&q=80' },
+            { id: 5, category: 'starter', title: 'سالاد سزار گریل', desc: 'کاهو رسمی، فیله مرغ گریل، پنیر پارمسان', price: 320000, img: 'https://images.unsplash.com/photo-1550304943-4f24f54ddde9?auto=format&fit=crop&w=300&q=80' },
+            { id: 6, category: 'starter', title: 'بروسکتا قارچ', desc: 'نان باگت تست شده، قارچ تفت داده شده با سیر', price: 180000, img: 'https://images.unsplash.com/photo-1572695157363-bc31c5ddf3eb?auto=format&fit=crop&w=300&q=80' },
+            { id: 7, category: 'hotbar', title: 'کمکس (دو نفره)', desc: 'قهوه دمی نسل سوم، دانه ۱۰۰٪ عربیکا', price: 160000, img: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=300&q=80' }
+        ];
+
+        const formatPrice = (price) => price.toLocaleString('fa-IR');
+        const navContainer = document.getElementById('category-list');
+        const listContainer = document.getElementById('menu-list');
+        const navbar = document.getElementById('navbar');
+
+        // Scroll Effect
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-black/90', 'border-white/10', 'backdrop-blur-md', 'py-2');
+                navbar.classList.remove('py-4', 'border-transparent');
+            } else {
+                navbar.classList.remove('bg-black/90', 'border-white/10', 'backdrop-blur-md', 'py-2');
+                navbar.classList.add('py-4', 'border-transparent');
+            }
+        });
+
+        // Render Tabs
+        function renderCategories(activeId = 'main') {
+            navContainer.innerHTML = categories.map(cat => {
+                const isActive = cat.id === activeId;
+                const activeClass = 'text-gold-400 border-b-2 border-gold-400 font-bold';
+                const inactiveClass = 'text-gray-500 hover:text-gray-300 font-medium border-b-2 border-transparent';
+                return `<button onclick="filterItems('${cat.id}')" class="whitespace-nowrap pb-2 text-sm transition-all duration-300 ${isActive ? activeClass : inactiveClass}">${cat.name}</button>`;
+            }).join('');
+        }
+
+        // Render List
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        function renderItems(filter = 'main') {
+            const filteredData = menuItems.filter(item => item.category === filter);
+            listContainer.innerHTML = filteredData.map((item, index) => `
+                <div class="item-card opacity-0 translate-y-10 transition-all duration-700 ease-out flex items-center gap-4 p-4 rounded-xl border border-white/5 bg-white/5 backdrop-blur-sm hover:border-gold-400/30 hover:bg-white/10 group">
+                    <div class="relative w-24 h-24 flex-shrink-0">
+                        <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover rounded-lg shadow-lg group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 rounded-lg ring-1 ring-white/10"></div>
+                    </div>
+                    <div class="flex-grow flex flex-col justify-center">
+                        <h3 class="text-gold-400 font-bold text-lg mb-1 group-hover:text-gold-300 transition-colors">${item.title}</h3>
+                        <p class="text-gray-400 text-xs font-light leading-relaxed line-clamp-2 pl-2">${item.desc}</p>
+                    </div>
+                    <div class="flex flex-col items-end justify-between h-24 py-1 gap-2 flex-shrink-0">
+                        <div class="text-right">
+                            <span class="text-gray-200 font-bold text-lg tracking-wider block">${formatPrice(item.price)}</span>
+                            <span class="text-[10px] text-gray-500 uppercase">تومان</span>
+                        </div>
+                        <button class="w-8 h-8 rounded-full border border-gold-400 text-gold-400 flex items-center justify-center hover:bg-gold-400 hover:text-black transition-all duration-300">
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" /></svg>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            document.querySelectorAll('.item-card').forEach((el, i) => {
+                el.style.transitionDelay = `${i * 100}ms`;
+                observer.observe(el);
+            });
+        }
+
+        function filterItems(id) {
+            renderCategories(id);
+            renderItems(id);
+        }
+
+        renderCategories();
+        renderItems();
+    </script>
+</body>
+</html>
